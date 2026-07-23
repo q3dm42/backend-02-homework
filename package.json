@@ -1,12 +1,23 @@
 {
-  "name": "@skypro-web-developer/backend-02-template",
+  "name": "library-rest-api",
   "version": "1.0.0",
-  "description": "Шаблон для выполнения второго домашнего задания",
+  "description": "REST API библиотеки на Express.js и MongoDB",
   "private": true,
   "main": "src/index.js",
   "scripts": {
-    "dev": "",
-    "start": ""
+    "dev": "nodemon --legacy-watch --watch src src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test --test-concurrency=1"
   },
-  "author": ""
+  "author": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.8.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0",
+    "nodemon": "^3.1.14"
+  }
 }
